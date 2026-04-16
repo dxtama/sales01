@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Purrfect World - 猫の可愛さ無限大</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;700&display=swap');
+
+        body {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #fff5f5 0%, #fff0f6 100%);
+        }
+
+        .cat-card:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* カスタムスクロールバー */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ffb7b7;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- ナビゲーション -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-pink-500 flex items-center gap-2">
+                <i class="fas fa-paw"></i> NekoLove
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#charm" class="hover:text-pink-500 transition">魅力</a>
+                <a href="#gallery" class="hover:text-pink-500 transition">ギャラリー</a>
+                <a href="#reasons" class="hover:text-pink-500 transition">愛される理由</a>
+                <a href="#contact" class="bg-pink-500 text-white px-4 py-2 rounded-full hover:bg-pink-600 transition">猫派になる</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <header class="hero-gradient min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    猫がいるだけで、<br>
+                    <span class="text-pink-500">世界はもっと輝く。</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    ふわふわの毛並み、気まぐれな性格、そして癒やしのゴロゴロ音。<br>
+                    猫が私たちに与えてくれる無償の愛と、究極の「可愛さ」を凝縮した場所へようこそ。
+                </p>
+                <div class="flex gap-4">
+                    <a href="#gallery" class="px-8 py-4 bg-pink-500 text-white rounded-full font-bold shadow-lg shadow-pink-200 hover:bg-pink-600 transition-all">
+                        癒やされにいく
+                    </a>
+                    <a href="#charm" class="px-8 py-4 border-2 border-pink-500 text-pink-500 rounded-full font-bold hover:bg-pink-50 transition-all">
+                        魅力を知る
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 relative">
+                <div class="w-full h-[400px] md:h-[500px] bg-pink-200 rounded-3xl overflow-hidden shadow-2xl floating">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80" alt="可愛い猫" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-4 animate-bounce">
+                    <div class="bg-pink-100 p-2 rounded-full text-pink-500 text-2xl">❤️</div>
+                    <div>
+                        <p class="font-bold">癒やし度 1000%</p>
+                        <p class="text-sm text-slate-500">心拍数が安定します</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3大魅力セクション -->
+    <section id="charm" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl font-bold mb-4">猫の「ここ」がたまらない</h2>
+                <div class="w-20 h-1 bg-pink-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- 魅力1 -->
+                <div class="text-center p-8 rounded-3xl bg-pink-50 cat-card reveal">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 text-3xl shadow-sm">
+                        🐾
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">プニプニの肉球</h3>
+                    <p class="text-slate-600">
+                        「猫のグミ」とも呼ばれるあの感触。触れるだけで日々のストレスが溶けていきます。
+                    </p>
+                </div>
+                <!-- 魅力2 -->
+                <div class="text-center p-8 rounded-3xl bg-blue-50 cat-card reveal">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 text-3xl shadow-sm">
+                        🐈
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">究極のツンデレ</h3>
+                    <p class="text-slate-600">
+                        さっきまでそっけなかったのに、急に膝の上に乗ってくる。そのギャップが中毒になります。
+                    </p>
+                </div>
+                <!-- 魅力3 -->
+                <div class="text-center p-8 rounded-3xl bg-yellow-50 cat-card reveal">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 text-3xl shadow-sm">
+                        💤
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">寝姿の天使感</h3>
+                    <p class="text-slate-600">
+                        丸まって寝る「アンモニャイト」や、お腹を見せる「へそ天」。見ているだけで平和な気持ちに。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フォトギャラリー -->
+    <section id="gallery" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+                <div>
+                    <h2 class="text-4xl font-bold mb-4">幸せな瞬間ギャラリー</h2>
+                    <p class="text-slate-500">世界中から集まった「可愛い」の決定版</p>
+                </div>
+                <div class="mt-6 md:mt-0">
+                    <span class="text-pink-500 font-bold border-b-2 border-pink-500 pb-1 cursor-pointer">もっと見る →</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="rounded-2xl overflow-hidden h-64 shadow-md reveal">
+                    <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=400&q=80" alt="サングラス猫" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="rounded-2xl overflow-hidden h-64 shadow-md reveal" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=400&q=80" alt="見つめる猫" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="rounded-2xl overflow-hidden h-80 shadow-md md:col-span-2 row-span-2 reveal" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=800&q=80" alt="親子猫" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="rounded-2xl overflow-hidden h-64 shadow-md reveal" style="transition-delay: 300ms;">
+                    <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=400&q=80" alt="白い猫" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="rounded-2xl overflow-hidden h-64 shadow-md reveal" style="transition-delay: 400ms;">
+                    <img src="https://images.unsplash.com/photo-1513245543132-31f507417b26?auto=format&fit=crop&w=400&q=80" alt="遊ぶ猫" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 愛される理由（データっぽく見せる） -->
+    <section id="reasons" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="reveal">
+                    <h2 class="text-4xl font-bold mb-8 leading-tight">なぜ、私たちは<br>猫に夢中になるのか？</h2>
+                    <ul class="space-y-6">
+                        <li class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-pink-100 rounded-xl flex items-center justify-center text-pink-500 font-bold">1</div>
+                            <div>
+                                <h4 class="font-bold text-lg">脳が癒やされる</h4>
+                                <p class="text-slate-600 italic text-sm">猫の動画を見るだけで、ストレスホルモンが減少するという研究結果も。</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-pink-100 rounded-xl flex items-center justify-center text-pink-500 font-bold">2</div>
+                            <div>
+                                <h4 class="font-bold text-lg">猫は対等なパートナー</h4>
+                                <p class="text-slate-600 italic text-sm">媚びない姿勢が、現代人の自立心と共鳴するのかもしれません。</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-pink-100 rounded-xl flex items-center justify-center text-pink-500 font-bold">3</div>
+                            <div>
+                                <h4 class="font-bold text-lg">言葉を超えた会話</h4>
+                                <p class="text-slate-600 italic text-sm">「にゃ〜」の一声に込められた感情は、何百もの単語より雄弁です。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative reveal">
+                    <div class="absolute -top-10 -right-10 text-9xl text-pink-50 opacity-10 font-bold">MEOW</div>
+                    <img src="https://images.unsplash.com/photo-1472491235688-bdc81a63246e?auto=format&fit=crop&w=600&q=80" alt="癒やしの猫" class="rounded-[40px] shadow-2xl relative z-10">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section id="contact" class="py-20">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-pink-500 rounded-[3rem] p-12 text-center text-white shadow-2xl reveal">
+                <h2 class="text-4xl font-bold mb-6">猫との生活を始めませんか？</h2>
+                <p class="text-pink-100 mb-10 text-lg">
+                    毎日がもっと楽しく、もっと優しくなります。<br>
+                    まずは保護猫カフェに足を運ぶことからスタート。
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button id="meow-btn" class="bg-white text-pink-500 px-8 py-4 rounded-full font-bold hover:bg-pink-50 transition-all flex items-center gap-2">
+                        <i class="fas fa-volume-up"></i> 猫の声を聴く
+                    </button>
+                    <button class="bg-pink-700 text-white px-8 py-4 rounded-full font-bold hover:bg-pink-800 transition-all">
+                        近くの猫に会いに行く
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="text-2xl font-bold text-white mb-6 flex justify-center items-center gap-2">
+                <i class="fas fa-paw"></i> NekoLove
+            </div>
+            <p class="mb-8">全ての猫たちが幸せに暮らせる世界を目指して。</p>
+            <div class="flex justify-center gap-6 mb-8 text-xl">
+                <a href="#" class="hover:text-pink-500 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-pink-500 transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="hover:text-pink-500 transition"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="text-sm border-t border-slate-800 pt-8">
+                &copy; 2024 NekoLove Project. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- 猫の鳴き声メッセージ用 -->
+    <div id="toast" class="fixed bottom-10 right-10 bg-white border-2 border-pink-500 px-6 py-4 rounded-2xl shadow-2xl transform translate-y-32 transition-all duration-300 z-[100] flex items-center gap-3">
+        <span class="text-2xl">🐱</span>
+        <span id="toast-text" class="font-bold text-slate-700"></span>
+    </div>
+
+    <script>
+        // スクロール時に要素を表示させるアニメーション
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // 鳴き声ボタンのロジック
+        const meowBtn = document.getElementById('meow-btn');
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toast-text');
+        
+        const meows = [
+            "ニャ〜ン！ (遊んで！)",
+            "ゴロゴロゴロ... (幸せだよ)",
+            "にゃっ？ (なになに？)",
+            "シャーッ！ (うそうそ、冗談だよ)",
+            "ミャオ (お腹すいた)",
+            "フミフミ中... (至福の時間)"
+        ];
+
+        meowBtn.addEventListener('click', () => {
+            const randomMeow = meows[Math.floor(Math.random() * meows.length)];
+            toastText.innerText = randomMeow;
+            toast.style.transform = "translateY(0)";
+            
+            setTimeout(() => {
+                toast.style.transform = "translateY(150px)";
+            }, 3000);
+        });
+
+        // スムーススクロールの追加補正
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
